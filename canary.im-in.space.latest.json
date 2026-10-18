@@ -12,20 +12,20 @@
             }
         ],
         "panickey": "QKfwgHfijYlwBFKfcNeqtHe3XkYqPnPqs0QReXotgJM=",
-        "release": "2026-09-18T09:00:45+02:00",
-        "expiry": "2026-10-18T09:00:45+02:00",
-        "freshness": "000000000000000000015eb8c700a420f2d98d16df300658d837215c1b22f54c",
+        "release": "2026-10-18T15:13:29+02:00",
+        "expiry": "2026-11-17T14:13:29+01:00",
+        "freshness": "00000000000000000000d466c92cd974030098be06ae7841f8a6afc1f84b2cca",
         "codes": [
-            "xopers",
-            "gag",
             "duress",
             "seize",
-            "xcred",
-            "raid",
+            "xopers",
             "war",
+            "gag",
             "subp",
+            "xcred",
             "trap",
-            "cease"
+            "cease",
+            "raid"
         ],
         "mirrors": null
     },
@@ -36,10 +36,10 @@
             "pubkeys": "LSw35ih4jjA5HhPZV4B8kVuZ+lOhjebCGRHDEl7phmB/wGWU+iGAC3J98JfX84Szur6Xw64pqPFQiRt3NodsDg==",
             "panickey": "e29G5s5lNwacZMuC3AKeT5X5vD0FoXy5ufXlWD1a+baRqEP04IKsN8Ay7U677nPX9dx+sRIuuqkjGqdIEl1cDQ==",
             "version": "S4yXQfSoXMZPEFQazcE8vMCd7+ShADrAa9lMcpcV6k5Ms56zRrewnEZYdLDIvkQ1Y8RN3LLwBvekDgLCeto1CQ==",
-            "release": "QaN9fiCZ2sCtxM4b2TlYx+opwYezoXO9lGIWe6DqsP7P5ylkJdKm1ey4CcjR15nH2ilO6pL9ZAGnxFgDThjwCg==",
-            "expiry": "obgA8C5yZmeO+Ai1leuUue8welRKX/yVNKqx8kNTWtq8m8ul4OHtjeEtlk6Dq3oRntOn8J/A5nv2mWRs3XhBBQ==",
-            "freshness": "I1ZPBZ9JSi51ZI0U9xZSq9+NDmw5rTLhmFpzWu3xwGDw6wec14o0JAz9H0Qu+ll9oi2HulLdW/qQJ7eHVlgGAA==",
-            "codes": "J9sfBpmsUM21wDlfqkicb8yXNTm4vx/nRebUUku6bdNFchWAU3+lK3bSta4s/9yDbLAfIldii2OFQubN4pXwDQ==",
+            "release": "z05bsqwtNjIn6TcPG8oNKfLC5xOQOSx1pLr8Bou2H9u3LIINndk+WMosdhg5EkpBV0ADxxKwH55ryXQrsZnkCw==",
+            "expiry": "ZxS7OdKO4jjc4uw/PeXq51GB+0NavmnOj2QZsQ8JOP3PPZubXGoIMVRUHer+DdPX34vhEcF3KgpSMOkdLUaKBA==",
+            "freshness": "f6gjSNCAF0ojAQyAyguGfS7w+abJL8Biknv9oZuV4gubGr9omLZNu/UjJLoZ5XqNq6BO+qz+pxgyqhXMp66MCw==",
+            "codes": "Lxx8Oq4zNDhtfaB55V5B1lv+qAE18RtiJv2mGeV5/QgGAW8TyuZPNHvU2a2VK7hrrzUgJ5W9kFQ7U0MZeRo0BQ==",
             "mirrors": "qAoJCJ8lZM/fu0ABLSlEPqYXAkBfN1qWTzMx8v4qbW9m6daIdoiM4Z8QQbjmGx7chewgPPoj7zc6dd52vB18Aw=="
         }
     }
